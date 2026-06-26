@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IR Production | Music Studio</title>
+    <meta
+      name="description"
+      content="IR Production is a modern music studio for recording, production, mixing, mastering, and creator audio."
+    />
+    <meta property="og:title" content="IR Production | Music Studio" />
+    <meta
+      property="og:description"
+      content="Professional recording, production, mixing, and mastering for artists and creators."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="IR Production home">
+        <span class="brand-mark">IR</span>
+        <span>Production</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#studio">Studio</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <button class="ghost-button small" id="adminOpen" type="button">Admin</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-media">
+          <img src="assets/studio-hero.png" alt="Minimal modern music production studio interior" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Recording / Production / Mixing / Mastering</p>
+          <h1 id="heroTitle">Music Production That Sounds Commercial, Not Artificial.</h1>
+          <p class="hero-copy" id="heroCopy">
+            IR Production is a calm, focused studio for artists, bands, podcasters, and creators ready to shape finished audio with clarity.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#contact">Book a Session</a>
+            <a class="secondary-button" href="#work">Listen to Our Work</a>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+      </section>
+
+      <section class="section intro-strip" aria-label="Studio highlights">
+        <p class="intro-statement" id="introCopy"></p>
+        <div>
+          <strong>Artist-first sessions</strong>
+          <span>Guided recording support from first take to final bounce.</span>
+        </div>
+        <div>
+          <strong>Clean production flow</strong>
+          <span>Editing, arrangement, vocal polish, mix prep, and release-ready masters.</span>
+        </div>
+        <div>
+          <strong>Fast inquiry path</strong>
+          <span>Share the project, choose the service, and get a clear next step.</span>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="servicesTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2 id="servicesTitle">Complete Music Production Under One Roof.</h2>
+        </div>
+        <div class="service-grid" id="servicesList"></div>
+      </section>
+
+      <section class="section" id="why" aria-labelledby="whyTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Why Choose IR Production?</p>
+          <h2 id="whyTitle">Commercial quality with an artist-first workflow.</h2>
+        </div>
+        <div class="reason-grid" id="reasonList"></div>
+      </section>
+
+      <section class="section studio-band" id="studio" aria-labelledby="studioTitle">
+        <div class="studio-copy">
+          <p class="eyebrow">Studio</p>
+          <h2 id="studioTitle">About IR Production</h2>
+          <p id="aboutText"></p>
+          <dl class="studio-details" id="studioDetails"></dl>
+        </div>
+        <div class="process-list" id="processList"></div>
+      </section>
+
+      <section class="section" id="clients" aria-labelledby="clientsTitle">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Who We Work With</p>
+            <h2 id="clientsTitle">Built for artists, creators, and professional audio projects.</h2>
+          </div>
+        </div>
+        <div class="client-list" id="clientList"></div>
+      </section>
+
+      <section class="section process-section" id="process" aria-labelledby="processTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Process</p>
+          <h2 id="processTitle">A clear path from idea to final master.</h2>
+        </div>
+        <div class="timeline" id="timelineList"></div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="workTitle">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Work</p>
+            <h2 id="workTitle">Selected projects and studio outcomes.</h2>
+          </div>
+          <a class="text-link" href="#contact">Start a project</a>
+        </div>
+        <div class="work-grid" id="portfolioList"></div>
+      </section>
+
+      <section class="section pricing-section" id="pricing" aria-labelledby="pricingTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricingTitle">Simple packages with flexible project quotes.</h2>
+        </div>
+        <div class="pricing-grid" id="pricingList"></div>
+      </section>
+
+      <section class="section testimonials" aria-labelledby="testimonialsTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Proof</p>
+          <h2 id="testimonialsTitle">What creators say after the session.</h2>
+        </div>
+        <div class="testimonial-grid" id="testimonialList"></div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faqTitle">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faqTitle">Questions artists usually ask before booking.</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contactTitle">Tell us what you are making.</h2>
+          <p>
+            Send a few details and IR Production will reply with the best session path, timeline, and next steps.
+          </p>
+          <div class="offer-panel" id="offerPanel"></div>
+          <div class="contact-lines" id="contactDetails"></div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Service needed
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Recording Session</option>
+              <option>Music Production</option>
+              <option>Mixing</option>
+              <option>Mastering</option>
+              <option>Podcast / Voice Recording</option>
+            </select>
+          </label>
+          <label>
+            Preferred timeframe
+            <input name="timeframe" type="text" placeholder="This week, next month, flexible..." />
+          </label>
+          <label class="wide">
+            Project details
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="primary-button wide" type="submit">Send Inquiry</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span>IR Production</span>
+        <p>Modern music studio for artists and creators.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Privacy Policy</a>
+        <a href="#contact">Terms</a>
+        <a href="#contact">Instagram</a>
+        <a href="#contact">YouTube</a>
+      </nav>
+    </footer>
+
+    <aside class="admin-panel" id="adminPanel" aria-label="Admin editing panel" aria-hidden="true">
+      <div class="admin-shell">
+        <div class="admin-head">
+          <div>
+            <p class="eyebrow">Admin</p>
+            <h2>Website Editor</h2>
+          </div>
+          <button class="icon-button" id="adminClose" type="button" aria-label="Close admin panel">x</button>
+        </div>
+        <div class="login-box" id="loginBox">
+          <label>
+            Access code
+            <input id="adminCode" type="password" placeholder="Enter code" />
+          </label>
+          <label>
+            Firebase admin email
+            <input id="adminEmail" type="email" placeholder="admin@example.com" />
+          </label>
+          <label>
+            Firebase admin password
+            <input id="adminPassword" type="password" placeholder="Firebase password" />
+          </label>
+          <button class="primary-button" id="adminLogin" type="button">Unlock</button>
+          <p class="admin-note" id="adminLoginStatus">Demo code: admin123. Firebase email/password is required after Firebase is configured.</p>
+        </div>
+        <div class="editor" id="editor" hidden>
+          <div class="editor-tabs" role="tablist" aria-label="Editable sections">
+            <button class="tab active" data-tab="offers" type="button">Offers</button>
+            <button class="tab" data-tab="pricing" type="button">Pricing</button>
+            <button class="tab" data-tab="services" type="button">Services</button>
+            <button class="tab" data-tab="portfolio" type="button">Portfolio</button>
+            <button class="tab" data-tab="about" type="button">About</button>
+            <button class="tab" data-tab="contact" type="button">Contact</button>
+          </div>
+          <div id="editorFields"></div>
+          <div class="editor-actions">
+            <button class="secondary-button" id="addItem" type="button">Add Item</button>
+            <button class="primary-button" id="saveChanges" type="button">Publish Changes</button>
+            <button class="ghost-button" id="resetContent" type="button">Reset Demo Content</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
